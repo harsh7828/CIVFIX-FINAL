@@ -1,0 +1,122 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  darkMode: 'class',
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50: '#F0F6FB',
+          100: '#DCE9F3',
+          200: '#B0C8DF',
+          300: '#7EA0C4',
+          400: '#5580AE',
+          500: '#3D6494',
+          600: '#2D4E7A',
+          700: '#1F3A5F',
+          800: '#1B2E44',
+          900: '#0D1B2A',
+        },
+        accent: {
+          50: '#FEF7EE',
+          100: '#FDECD4',
+          200: '#FAD4A8',
+          300: '#F8BC7C',
+          400: '#F5A24E',
+          500: '#F28C2A',
+          600: '#E07818',
+          700: '#C96300',
+          800: '#A85200',
+          900: '#7A3B00',
+        },
+        success: {
+          50: '#EDFAF3',
+          100: '#D4F5E4',
+          400: '#4DC97E',
+          500: '#27A85E',
+          600: '#1F7A44',
+          700: '#1A5C35',
+        },
+        danger: {
+          50: '#FEF0F0',
+          100: '#FAD7D7',
+          400: '#E05555',
+          500: '#D12B2B',
+          600: '#A31E1E',
+          700: '#7A1515',
+        },
+        warning: {
+          50: '#FFFAEB',
+          100: '#FFF3CC',
+          400: '#E8A800',
+          500: '#C47F00',
+          600: '#8A5A00',
+        },
+        gray: {
+          50: '#FAFBFC',
+          100: '#F7FAFC',
+          200: '#E2E8F0',
+          300: '#CBD5E0',
+          400: '#A0AEC0',
+          500: '#718096',
+          600: '#4A5568',
+          700: '#2D3748',
+          800: '#1E2530',
+          900: '#131820',
+          950: '#0A0D12',
+        },
+        surface: {
+          dark: '#0D1B2A',
+          card: '#FFFFFF',
+          page: '#F4F7FB',
+          border: '#E2E8F0',
+        },
+      },
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+        display: ['DM Sans', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'Fira Code', 'monospace'],
+      },
+      borderRadius: {
+        xl: '12px',
+        '2xl': '16px',
+      },
+      boxShadow: {
+        card: '0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)',
+        'card-hover': '0 4px 12px rgba(0,0,0,0.10)',
+        modal: '0 20px 60px rgba(0,0,0,0.15)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.3s ease-out',
+        'fade-up': 'fadeUp 0.4s ease-out',
+        'slide-in': 'slideIn 0.3s ease-out',
+        'scale-in': 'scaleIn 0.2s ease-out',
+        'pulse-soft': 'pulseSoft 2s infinite',
+        'spin-slow': 'spin 3s linear infinite',
+      },
+      keyframes: {
+        fadeIn: {
+          from: { opacity: '0' },
+          to: { opacity: '1' },
+        },
+        fadeUp: {
+          from: { opacity: '0', transform: 'translateY(8px)' },
+          to: { opacity: '1', transform: 'translateY(0)' },
+        },
+        slideIn: {
+          from: { opacity: '0', transform: 'translateX(16px)' },
+          to: { opacity: '1', transform: 'translateX(0)' },
+        },
+        scaleIn: {
+          from: { opacity: '0', transform: 'scale(0.95)' },
+          to: { opacity: '1', transform: 'scale(1)' },
+        },
+        pulseSoft: {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0.7' },
+        },
+      },
+    },
+  },
+  plugins: [],
+};
